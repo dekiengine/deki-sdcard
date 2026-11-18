@@ -3,6 +3,7 @@
   "displayName": "SD Card",
   "minEngine": "0.40.0",
   "buildDefine": "DEKI_PACKAGE_SDCARD",
+  "deviceNeeds": ["external-storage"],
   "requires": [],
   "features": [],
   "dependencies": {}
