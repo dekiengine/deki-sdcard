@@ -43,11 +43,7 @@ public:
     // ---- Storage Mode (USB Mass Storage) ----
 
     virtual bool SupportsStorageMode() const { return false; }
-    virtual bool SetStorageMode(bool enabled)
-    {
-        (void)enabled;
-        return false;
-    }
+    virtual bool SetStorageMode([[maybe_unused]] bool enabled) { return false; }
     virtual bool IsStorageMode() const { return false; }
 };
 
